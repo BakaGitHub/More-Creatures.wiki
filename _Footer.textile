@@ -18,7 +18,7 @@ Hostile Mobs
 "-Spirit":https://github.com/BakaGitHub/More-Creatures/wiki/Spirit
 
 Neutral Mobs
-"-Turtle Warrier":https://github.com/BakaGitHub/More-Creatures/wiki/Turtle-Warrior
+"-Turtle Warrior":https://github.com/BakaGitHub/More-Creatures/wiki/Turtle-Warrior
 "-Anglerfish":https://github.com/BakaGitHub/More-Creatures/wiki/Anglerfish
 "-JellyFish":https://github.com/BakaGitHub/More-Creatures/wiki/JellyFish
 

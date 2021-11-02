@@ -1,0 +1,4 @@
+Lava Monster is Hostile Mobs
+Lava Monster can be found in the same location as Piglin
+
+Death Drop : Rotten Flesh, Lava Bucket, Blaze Powder

@@ -1,0 +1,6 @@
+Ostrich is Passive Mobs / Tame Mobs
+Ostrich can be found in Savanna
+
+Death Drop : "Corn":https://github.com/BakaGitHub/More-Creatures/wiki/Corn
+
+You can give Raw Small Worm To Ostrich by drop

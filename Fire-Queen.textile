@@ -1,0 +1,8 @@
+Fire Queen is Main Bosses
+Fire Queen can summoned by:
+
+Death Drop : Ancient Nether Sword
+
+Hp: 1500
+Attack Damage: 2
+3 Ability (Skill)

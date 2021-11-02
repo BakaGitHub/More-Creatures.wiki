@@ -1,0 +1,8 @@
+Basalt Golem is Main Bosses
+Basalt Golem can summoned by:
+
+Death Drop : Flame Blaster
+
+Hp: 1000
+Attack Damage: 10
+3 Ability (Skill)

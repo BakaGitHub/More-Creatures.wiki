@@ -3,6 +3,8 @@ Passive Mobs
 "-Penguin":https://github.com/BakaGitHub/More-Creatures/wiki/Penguin
 "-Butterfly":https://github.com/BakaGitHub/More-Creatures/wiki/Butterfly
 "-Enchant Trader":https://github.com/BakaGitHub/More-Creatures/wiki/Enchant-Trader
+"-Hill Climber":https://github.com/BakaGitHub/More-Creatures/wiki/Hill-Climber
+"-Ostrich":https://github.com/BakaGitHub/More-Creatures/wiki/Ostrich
 
 Hostile Mobs
 "-Wormy":https://github.com/BakaGitHub/More-Creatures/wiki/Wormy
@@ -10,15 +12,23 @@ Hostile Mobs
 "-Alligator":https://github.com/BakaGitHub/More-Creatures/wiki/Alligator
 "-Anglerfish":https://github.com/BakaGitHub/More-Creatures/wiki/Anglerfish
 "-Ant":https://github.com/BakaGitHub/More-Creatures/wiki/Ant
-"-Anglerfish":https://github.com/BakaGitHub/More-Creatures/wiki/Anglerfish
 "-Dark Assassin":https://github.com/BakaGitHub/More-Creatures/wiki/Dark-Assassin
+"-Half Human Half Skeleton":https://github.com/BakaGitHub/More-Creatures/wiki/Half-Human-Half-Skeleton
+"-Lava Monster:https://github.com/BakaGitHub/More-Creatures/wiki/Lava-Monster
+"-Lighting Bug:https://github.com/BakaGitHub/More-Creatures/wiki/Lighting-Bug
+"-Rhino":https://github.com/BakaGitHub/More-Creatures/wiki/Rhino
+"-Spirit":https://github.com/BakaGitHub/More-Creatures/wiki/Spirit
 
 Neutral Mobs
 "-Turtle Warrier":https://github.com/BakaGitHub/More-Creatures/wiki/Turtle-Warrior
+"-Anglerfish":https://github.com/BakaGitHub/More-Creatures/wiki/Anglerfish
+"-JellyFish":https://github.com/BakaGitHub/More-Creatures/wiki/JellyFish
 
-Bosses
-"-Basalt Golem":https://github.com/BakaGitHub/More-Creatures/wiki/Basalt-Golem
+Main Bosses
 "-Bloody Crimson King":https://github.com/BakaGitHub/More-Creatures/wiki/Bloody-Crimson-King
+"-Reaper":https://github.com/BakaGitHub/More-Creatures/wiki/Reaper
+"-Warped Enderman":https://github.com/BakaGitHub/More-Creatures/wiki/Warped-Enderman
+"-Basalt Golem":https://github.com/BakaGitHub/More-Creatures/wiki/Basalt-Golem
 "-Fire Queen":https://github.com/BakaGitHub/More-Creatures/wiki/Fire-Queen
 
 Naturally Block Spawn
@@ -26,10 +36,11 @@ Naturally Block Spawn
 "-PopUpLava":https://github.com/BakaGitHub/More-Creatures/wiki/PopUpLava
 
 Block
+"-Upgrade Table":https://github.com/BakaGitHub/More-Creatures/wiki/Upgrade-Table
 "-Glow Orb":https://github.com/BakaGitHub/More-Creatures/wiki/Glow-Orb
+"-Scarecrow":https://github.com/BakaGitHub/More-Creatures/wiki/Scarecrow
 
-
-Chest
+Naturally Chest Spawn
 "-Cave Minecart Chest":https://github.com/BakaGitHub/More-Creatures/wiki/Cave-Minecart-Chest
 "-Old Minecart Chest":https://github.com/BakaGitHub/More-Creatures/wiki/Old-Minecart-Chest
 
@@ -44,5 +55,11 @@ Spawner Totem
 "-Golden Tier":https://github.com/BakaGitHub/More-Creatures/wiki/Golden-Tier
 "-Diamond Tier":https://github.com/BakaGitHub/More-Creatures/wiki/Diamond-Tier
 
+Structures In Nether
+"-Netherrack Pile":https://github.com/BakaGitHub/More-Creatures/wiki/NetherPile
+"-Nether Tunnel":https://github.com/BakaGitHub/More-Creatures/wiki/Nether-Tunnel
+
+Raid Bosses
+"-Pillager Boss":https://github.com/BakaGitHub/More-Creatures/wiki/Pillager-Boss
 
 

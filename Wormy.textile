@@ -2,4 +2,4 @@ Wormy is Hostile Mobs
 Wormy can be found in Desert (At Night Time)
 Wormy is Very Strong Mob
 
-Death Drop : Bone Block, Wormy Chestplate, Sand, Wormy Meat
+Death Drop : Bone Block, Wormy Chestplate, Sand, Wormy Meat, Saddle

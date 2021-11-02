@@ -1,6 +1,8 @@
 Passive Mobs
 "-Raccoon":https://github.com/BakaGitHub/More-Creatures/wiki/Raccoon
 "-Penguin":https://github.com/BakaGitHub/More-Creatures/wiki/Penguin
+"-Butterfly":https://github.com/BakaGitHub/More-Creatures/wiki/Butterfly
+"-Enchant Trader":https://github.com/BakaGitHub/More-Creatures/wiki/Enchant-Trader
 
 Hostile Mobs
 "-Wormy":https://github.com/BakaGitHub/More-Creatures/wiki/Wormy
@@ -9,6 +11,7 @@ Hostile Mobs
 "-Anglerfish":https://github.com/BakaGitHub/More-Creatures/wiki/Anglerfish
 "-Ant":https://github.com/BakaGitHub/More-Creatures/wiki/Ant
 "-Anglerfish":https://github.com/BakaGitHub/More-Creatures/wiki/Anglerfish
+"-Dark Assassin":https://github.com/BakaGitHub/More-Creatures/wiki/Dark-Assassin
 
 Neutral Mobs
 "-Turtle Warrier":https://github.com/BakaGitHub/More-Creatures/wiki/Turtle-Warrior
@@ -16,21 +19,30 @@ Neutral Mobs
 Bosses
 "-Basalt Golem":https://github.com/BakaGitHub/More-Creatures/wiki/Basalt-Golem
 "-Bloody Crimson King":https://github.com/BakaGitHub/More-Creatures/wiki/Bloody-Crimson-King
+"-Fire Queen":https://github.com/BakaGitHub/More-Creatures/wiki/Fire-Queen
 
 Naturally Block Spawn
 "-Basalt Hole":https://github.com/BakaGitHub/More-Creatures/wiki/Basalt-Hole
 "-PopUpLava":https://github.com/BakaGitHub/More-Creatures/wiki/PopUpLava
 
 Block
-
+"-Glow Orb":https://github.com/BakaGitHub/More-Creatures/wiki/Glow-Orb
 
 
 Chest
+"-Cave Minecart Chest":https://github.com/BakaGitHub/More-Creatures/wiki/Cave-Minecart-Chest
+"-Old Minecart Chest":https://github.com/BakaGitHub/More-Creatures/wiki/Old-Minecart-Chest
 
+Crops
+"-Coal Plants":https://github.com/BakaGitHub/More-Creatures/wiki/Coal-Plants
+"-Gold Plants":https://github.com/BakaGitHub/More-Creatures/wiki/Gold-Plants
+"-Iron Plants":https://github.com/BakaGitHub/More-Creatures/wiki/Iron-Plants
+"-Diamond Plants":https://github.com/BakaGitHub/More-Creatures/wiki/Diamond-Plants
 
-
-
-
+Spawner Totem
+"-Iron Tier":https://github.com/BakaGitHub/More-Creatures/wiki/Iron-Tier
+"-Golden Tier":https://github.com/BakaGitHub/More-Creatures/wiki/Golden-Tier
+"-Diamond Tier":https://github.com/BakaGitHub/More-Creatures/wiki/Diamond-Tier
 
 
 

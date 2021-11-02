@@ -1,0 +1,7 @@
+Penguin is Passive Mobs
+Penguin can be found in Tundra Biome
+
+Death Drop : Cod
+
+You can give Cod to Penguin
+Give Cod Penguin will give you 1 Ice and 2 Snowball

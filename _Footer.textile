@@ -14,8 +14,8 @@ Hostile Mobs
 "-Ant":https://github.com/BakaGitHub/More-Creatures/wiki/Ant
 "-Dark Assassin":https://github.com/BakaGitHub/More-Creatures/wiki/Dark-Assassin
 "-Half Human Half Skeleton":https://github.com/BakaGitHub/More-Creatures/wiki/Half-Human-Half-Skeleton
-"-Lava Monster:https://github.com/BakaGitHub/More-Creatures/wiki/Lava-Monster
-"-Lighting Bug:https://github.com/BakaGitHub/More-Creatures/wiki/Lighting-Bug
+"-Lava Monster":https://github.com/BakaGitHub/More-Creatures/wiki/Lava-Monster
+"-Lighting Bug":https://github.com/BakaGitHub/More-Creatures/wiki/Lighting-Bug
 "-Rhino":https://github.com/BakaGitHub/More-Creatures/wiki/Rhino
 "-Spirit":https://github.com/BakaGitHub/More-Creatures/wiki/Spirit
 

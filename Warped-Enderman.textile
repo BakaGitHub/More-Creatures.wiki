@@ -1,0 +1,9 @@
+Warped Enderman is Main Bosses
+Warped Enderman can summoned by:
+
+
+Death Drop : EndWarp Helmet, EndWarp Chestplate, EndWarp Leggings, EndWarp Boots
+
+Hp: 750
+Attack Damage: 14
+3 Ability (Skill)

@@ -1,0 +1,7 @@
+Upgrade Table can be craft by:
+
+If you drop wooden axe and stick on Upgrade Table and wait like 5-10 sec A stick will turn into oak log
+
+If you place cobblestone on Upgrade Table and wait like 3-6 sec A cobblestone will break and It have chance to drop:                         
+[diamond(Rare), raw gold, raw iron, redstone, lapis, iron nugget, gold nugget, cobblestone, stone, diorite, andesite, granite, gravel, sand]
+

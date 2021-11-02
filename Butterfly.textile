@@ -1,0 +1,7 @@
+Butterfly is Passive Mobs
+Butterfly can be found in the same location as sheep
+
+Death Drop : Feather
+
+Butterfly love the flower
+You can give flower to Butterfly

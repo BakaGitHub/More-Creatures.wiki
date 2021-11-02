@@ -1,0 +1,4 @@
+Half Human Half Skeleton is Hostile Mobs
+Half Human Half Skeleton can be found in the same location as Skeleton
+
+Death Drop : Bone, Arrow, Enchant Bow, Raw Gold

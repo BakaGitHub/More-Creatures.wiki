@@ -3,5 +3,5 @@ Penguin can be found in Tundra Biome
 
 Death Drop : Cod
 
-You can give Cod to Penguin
+You can give Cod to Penguin By Drop
 Give Cod Penguin will give you 1 Ice and 2 Snowball

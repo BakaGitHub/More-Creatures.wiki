@@ -1,7 +1,5 @@
 Mobs
 
-[-Raccoon](https://github.com/BakaGitHub/More-Creatures/wiki/-Raccoon)
-
-
-
-
+"-Raccoon":https://github.com/BakaGitHub/More-Creatures/wiki/-Raccoon
+"-Wormy":https://github.com/BakaGitHub/More-Creatures/wiki/Wormy
+"-Lighting Bug":https://github.com/BakaGitHub/More-Creatures/wiki/Lighting-Bug

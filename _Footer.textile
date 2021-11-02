@@ -37,6 +37,7 @@ Block
 "-Upgrade Table":https://github.com/BakaGitHub/More-Creatures/wiki/Upgrade-Table
 "-Glow Orb":https://github.com/BakaGitHub/More-Creatures/wiki/Glow-Orb
 "-Scarecrow":https://github.com/BakaGitHub/More-Creatures/wiki/Scarecrow
+"-Earthenware":https://github.com/BakaGitHub/More-Creatures/wiki/Earthenware
 
 Naturally Chest Spawn
 "-Cave Minecart Chest":https://github.com/BakaGitHub/More-Creatures/wiki/Cave-Minecart-Chest

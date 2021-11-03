@@ -7,3 +7,5 @@ Death Drop : Scythe, Wither Skeleton Skull
 Hp: 500
 Attack Damage: 1(+11)
 3 Ability (Skill)
+
+Recommend Full Diamond With Protection 4

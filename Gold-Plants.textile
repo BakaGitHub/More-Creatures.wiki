@@ -1,0 +1,3 @@
+Gold Plants can be craft by:
+
+Place Gold Plants down It will Generate A Gold

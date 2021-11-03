@@ -49,11 +49,6 @@ Crops
 "-Iron Plants":https://github.com/BakaGitHub/More-Creatures/wiki/Iron-Plants
 "-Diamond Plants":https://github.com/BakaGitHub/More-Creatures/wiki/Diamond-Plants
 
-Spawner Totem
-"-Iron Tier":https://github.com/BakaGitHub/More-Creatures/wiki/Iron-Tier
-"-Golden Tier":https://github.com/BakaGitHub/More-Creatures/wiki/Golden-Tier
-"-Diamond Tier":https://github.com/BakaGitHub/More-Creatures/wiki/Diamond-Tier
-
 Structures In Nether
 "-Netherrack Pile":https://github.com/BakaGitHub/More-Creatures/wiki/NetherPile
 "-Nether Tunnel":https://github.com/BakaGitHub/More-Creatures/wiki/Nether-Tunnel

@@ -48,6 +48,8 @@ Crops
 "-Gold Plants":https://github.com/BakaGitHub/More-Creatures/wiki/Gold-Plants
 "-Iron Plants":https://github.com/BakaGitHub/More-Creatures/wiki/Iron-Plants
 "-Diamond Plants":https://github.com/BakaGitHub/More-Creatures/wiki/Diamond-Plants
+"-Corn":https://github.com/BakaGitHub/More-Creatures/wiki/Corn
+"-Cabbage":https://github.com/BakaGitHub/More-Creatures/wiki/Cabbage
 
 Structures In Nether
 "-Netherrack Pile":https://github.com/BakaGitHub/More-Creatures/wiki/NetherPile

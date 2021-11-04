@@ -4,7 +4,7 @@ Reaper can summoned by:
 
 Death Drop : Scythe, Wither Skeleton Skull
 
-Hp: 500
+Hp: 300
 Attack Damage: 1(+11)
 3 Ability (Skill)
 

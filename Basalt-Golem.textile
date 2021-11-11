@@ -7,4 +7,4 @@ Hp: 1000
 Attack Damage: 10
 3 Ability (Skill)
 
-Recommend Almost Full Endwarp With Protection 4
+Difficulty : Hard

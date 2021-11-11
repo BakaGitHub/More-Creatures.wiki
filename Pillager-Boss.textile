@@ -1,7 +1,7 @@
 Pillager Boss is Raid Bosses
 Pillager Boss can summoned by:
 
-Death Drop : Copper Chest, Silver Chest, Golden Chest
+Death Drop : Copper Pillager Boss Chest, Silver Pillager Boss Chest, Golden Pillager Boss Chest
 
 Hp: 2500
 True Damage: 5

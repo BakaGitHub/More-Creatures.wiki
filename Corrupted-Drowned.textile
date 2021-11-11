@@ -7,3 +7,5 @@ Hp: 1000
 Damage: 8
 1 Ability (Skill)
 Every 25 Sec Will Goes Next Wave
+
+Difficulty : Normal

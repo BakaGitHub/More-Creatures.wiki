@@ -1,3 +1,6 @@
+Read Me First
+"-Home":https://github.com/BakaGitHub/More-Creatures/wiki/Home
+
 Passive Mobs
 "-Raccoon":https://github.com/BakaGitHub/More-Creatures/wiki/Raccoon
 "-Penguin":https://github.com/BakaGitHub/More-Creatures/wiki/Penguin

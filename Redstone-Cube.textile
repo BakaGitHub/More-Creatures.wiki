@@ -1,0 +1,6 @@
+Redstone Cube is Hostile Mobs
+Redstone Cube can be found in the same location as Creeper
+
+Death Drop : Redstone Block, Rotten Flesh, Redstone, Redstone Ore
+
+Redstone Cube Will Eat Near Redstone (Block)

@@ -1,0 +1,11 @@
+Space Ship is Raid Bosses
+Space Ship can summoned by:
+
+Death Drop : Copper Space Ship Chest, Silver Space Ship Chest, Golden Space Ship Chest
+
+Hp: 12000
+Damage: 0
+1 Ability (Skill)
+Every 25 Sec Will Goes Next Wave
+
+Difficulty : Very Hard

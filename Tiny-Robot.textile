@@ -15,7 +15,7 @@ You can give Wooden Hoe to Tiny Robot By Drop
 -Then Make Tiny Robot Get Near A Wheat/Potatos/Carrots Or Place A Pumpkin/Melon Under Tiny Robot
 -Tiny Robot Will Can Generate A Food
 
-Tiny Robot Can Get Only 1 Profession If You Give Wooden Hoe Or Wooden Pickaxe Or Wooden Axe Tiny Robot Will Get That Profession And Will Forget Profession Before
+Tiny Robot Can Get Only 1 Profession If You Give Wooden Hoe Or Wooden Pickaxe Or Wooden Axe Tiny Robot will get that Profession And will forget the previous ones
 
 
 

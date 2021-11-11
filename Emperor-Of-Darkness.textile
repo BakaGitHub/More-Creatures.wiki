@@ -1,0 +1,11 @@
+Emperor Of Darkness is Raid Bosses
+Emperor Of Darkness can summoned by use Dark flower craft by:
+
+Death Drop : Copper Emperor Of Darkness Chest, Silver Emperor Of Darkness Chest, Golden Emperor Of Darkness Chest
+
+Hp: 2500
+Damage: 2
+2 Ability (Skill)
+Every 25 Sec Will Goes Next Wave
+
+Difficulty : INSANE

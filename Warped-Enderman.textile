@@ -8,4 +8,4 @@ Hp: 750
 Attack Damage: 14
 3 Ability (Skill)
 
-Recommend Full Diamond With Protection 4
+Difficulty : Hard

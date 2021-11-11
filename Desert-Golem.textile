@@ -1,0 +1,9 @@
+Desert Golem is Passive Mobs
+Desert Golem can be summoned by:
+
+Death Drop : Sand
+
+Desert Golem Can Resistance A Fire
+You can give Sand Or Sandstone to Desert Golem By Drop To Heal
+
+

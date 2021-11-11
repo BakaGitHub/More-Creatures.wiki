@@ -8,6 +8,7 @@ Passive Mobs
 "-Enchant Trader":https://github.com/BakaGitHub/More-Creatures/wiki/Enchant-Trader
 "-Hill Climber":https://github.com/BakaGitHub/More-Creatures/wiki/Hill-Climber
 "-Ostrich":https://github.com/BakaGitHub/More-Creatures/wiki/Ostrich
+"-Tiny Robot":https://github.com/BakaGitHub/More-Creatures/wiki/Tiny-Robot
 
 Hostile Mobs
 "-Wormy":https://github.com/BakaGitHub/More-Creatures/wiki/Wormy
@@ -19,6 +20,7 @@ Hostile Mobs
 "-Lava Monster":https://github.com/BakaGitHub/More-Creatures/wiki/Lava-Monster
 "-Rhino":https://github.com/BakaGitHub/More-Creatures/wiki/Rhino
 "-Spirit":https://github.com/BakaGitHub/More-Creatures/wiki/Spirit
+"-Endstone Eater":https://github.com/BakaGitHub/More-Creatures/wiki/Endstone-Eater
 
 Neutral Mobs
 "-Turtle Warrior":https://github.com/BakaGitHub/More-Creatures/wiki/Turtle-Warrior

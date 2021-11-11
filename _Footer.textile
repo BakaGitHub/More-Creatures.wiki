@@ -9,6 +9,9 @@ Passive Mobs
 "-Hill Climber":https://github.com/BakaGitHub/More-Creatures/wiki/Hill-Climber
 "-Ostrich":https://github.com/BakaGitHub/More-Creatures/wiki/Ostrich
 "-Tiny Robot":https://github.com/BakaGitHub/More-Creatures/wiki/Tiny-Robot
+"-Hamster":https://github.com/BakaGitHub/More-Creatures/wiki/Hamster
+"-Small Worm":https://github.com/BakaGitHub/More-Creatures/wiki/Smallworm
+"-Desert Golem":https://github.com/BakaGitHub/More-Creatures/wiki/Desert-Golem
 
 Hostile Mobs
 "-Wormy":https://github.com/BakaGitHub/More-Creatures/wiki/Wormy
@@ -21,6 +24,10 @@ Hostile Mobs
 "-Rhino":https://github.com/BakaGitHub/More-Creatures/wiki/Rhino
 "-Spirit":https://github.com/BakaGitHub/More-Creatures/wiki/Spirit
 "-Endstone Eater":https://github.com/BakaGitHub/More-Creatures/wiki/Endstone-Eater
+"-Crystal Guard":https://github.com/BakaGitHub/More-Creatures/wiki/Crystal-Guard
+"-Cyclops":https://github.com/BakaGitHub/More-Creatures/wiki/Cyclops
+"-Ender Undead Protector":https://github.com/BakaGitHub/More-Creatures/wiki/Ender-Undead-Protector
+"-Redstone Cube":https://github.com/BakaGitHub/More-Creatures/wiki/Redstone-Cube
 
 Neutral Mobs
 "-Turtle Warrior":https://github.com/BakaGitHub/More-Creatures/wiki/Turtle-Warrior

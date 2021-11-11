@@ -24,6 +24,7 @@ Neutral Mobs
 "-Turtle Warrior":https://github.com/BakaGitHub/More-Creatures/wiki/Turtle-Warrior
 "-Anglerfish":https://github.com/BakaGitHub/More-Creatures/wiki/Anglerfish
 "-JellyFish":https://github.com/BakaGitHub/More-Creatures/wiki/JellyFish
+"-Stone Monster":https://github.com/BakaGitHub/More-Creatures/wiki/Stone-Monster
 
 Main Bosses
 "-Bloody Crimson King":https://github.com/BakaGitHub/More-Creatures/wiki/Bloody-Crimson-King
@@ -60,6 +61,27 @@ Structures In Nether
 "-Nether Tunnel":https://github.com/BakaGitHub/More-Creatures/wiki/Nether-Tunnel
 
 Raid Bosses
+"-Corrupted Drowned":https://github.com/BakaGitHub/More-Creatures/wiki/Corrupted-Drowned
 "-Pillager Boss":https://github.com/BakaGitHub/More-Creatures/wiki/Pillager-Boss
+"-Scarecrow Boss":https://github.com/BakaGitHub/More-Creatures/wiki/Scarecrow-Boss
+"-Space Ship":https://github.com/BakaGitHub/More-Creatures/wiki/Space-Ship
+"-Emperor Of Darkness":https://github.com/BakaGitHub/More-Creatures/wiki/Emperor-Of-Darkness
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 

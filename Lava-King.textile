@@ -5,7 +5,7 @@ Death Drop : Lava Helmet, Lava Chestplate, Lava Leggings, Lava Boots
 
 Hp: 2000
 2 Ability (Skill)
-Recommend Full Endwarp With Protection 4
+Difficulty : Very Hard
 
 Phase 1
 Attack Damage: 5

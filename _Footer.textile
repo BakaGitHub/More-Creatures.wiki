@@ -28,6 +28,7 @@ Main Bosses
 "-Warped Enderman":https://github.com/BakaGitHub/More-Creatures/wiki/Warped-Enderman
 "-Basalt Golem":https://github.com/BakaGitHub/More-Creatures/wiki/Basalt-Golem
 "-Fire Queen":https://github.com/BakaGitHub/More-Creatures/wiki/Fire-Queen
+"-Lava King":https://github.com/BakaGitHub/More-Creatures/wiki/Lava-King
 
 Naturally Block Spawn
 "-Basalt Hole":https://github.com/BakaGitHub/More-Creatures/wiki/Basalt-Hole

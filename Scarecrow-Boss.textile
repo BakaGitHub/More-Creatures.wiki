@@ -1,0 +1,11 @@
+Scarecrow Boss is Raid Bosses
+Scarecrow Boss can summoned by:
+
+Death Drop : Copper Scarecrow Boss Chest, Silver Scarecrow Boss Chest, Golden Scarecrow Boss Chest
+
+Hp: 8000
+Damage: 8
+1 Ability (Skill)
+Every 25 Sec Will Goes Next Wave
+
+Difficulty : Very Hard

@@ -1,5 +1,5 @@
 Space Ship is Raid Bosses
-Space Ship can summoned by:
+Space Ship can summoned by kill cow at Y 200+
 
 Death Drop : Copper Space Ship Chest, Silver Space Ship Chest, Golden Space Ship Chest
 

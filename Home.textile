@@ -14,10 +14,13 @@ Very Hard = Recommend Full Lava Armor With Protection 4
 INSANE = Recommend Alien Boots and Lava Leggings and Deadly Leather Chestplate and Straw Hat With Protection 4
 IMPOSSIBLE = Recommend IDK
 
+Update List 1.1.0
 
-
-
-
-
-
+* Chorus King (Boss)
+* Rename Some Advacements
+* Wraith Potion (Spectator 10s)
+* Texture For DNA
+* 3 More Enchant Trader Weapon Trade
+* 7 New Items
+* Nerf GhostFlux Rates Drop From Diamond Chest (Emperor Of Darkness)
 

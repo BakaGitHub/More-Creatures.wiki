@@ -17,10 +17,21 @@ IMPOSSIBLE = Recommend IDK
 Update List 1.1.0
 
 * Chorus King (Boss)
+* Guardian B.. (Boss)
+* Void.. (Boss)
+
+* 4 New Biomes
+* 1 New Dimension
+* 2 New Structures
+
+* Quest! Use Diamond to get quest then u need to finish quest if finish now hold a quest book it will give u reward
+
+* 16 New Items
 * Rename Some Advacements
 * Wraith Potion (Spectator 10s)
-* Texture For DNA
+* Texture for some old items
 * 3 More Enchant Trader Weapon Trade
-* 7 New Items
 * Nerf GhostFlux Rates Drop From Diamond Chest (Emperor Of Darkness)
+* Fixed Bugs
+
 

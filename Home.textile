@@ -29,6 +29,7 @@ Update List 1.1.1 ~~~~~~!!!!!!~~~~~!!!!!?!?!?!?!??!?!?!??!?!
 * 2 New Buff Blocks (Buff Block is block that can buff players around that block like beacon
 
 * 16 New Items
+* 6 New Advacements
 * Rename Some Advacements
 * Wraith Potion (Spectator 10s)
 * Texture for some old items

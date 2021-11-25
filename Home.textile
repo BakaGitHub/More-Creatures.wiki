@@ -14,7 +14,7 @@ Very Hard = Recommend Full Lava Armor With Protection 4
 INSANE = Recommend Alien Boots and Lava Leggings and Deadly Leather Chestplate and Straw Hat With Protection 4
 IMPOSSIBLE = Recommend IDK
 
-Update List 1.1.0
+Update List 1.1.1 ~~~~~~!!!!!!~~~~~!!!!!?!?!?!?!??!?!?!??!?!
 
 * Chorus King (Boss)
 * Guardian B.. (Boss)
@@ -26,6 +26,8 @@ Update List 1.1.0
 
 * Quest! Use Diamond to get quest then u need to finish quest if finish now hold a quest book it will give u reward
 
+* 2 New Buff Blocks (Buff Block is block that can buff players around that block like beacon
+
 * 16 New Items
 * Rename Some Advacements
 * Wraith Potion (Spectator 10s)
@@ -33,5 +35,3 @@ Update List 1.1.0
 * 3 More Enchant Trader Weapon Trade
 * Nerf GhostFlux Rates Drop From Diamond Chest (Emperor Of Darkness)
 * Fixed Bugs
-
-
